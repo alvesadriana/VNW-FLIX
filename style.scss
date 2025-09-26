@@ -1,0 +1,24 @@
+// seletores: propriedades: valores
+
+img
+{
+    width: 300px;
+}
+
+*
+{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.card
+{
+    background-color: aqua;
+    border: 10px solid rgb(238, 87, 112);
+}
+
+#bt1
+{
+    background-color: blueviolet;
+}
